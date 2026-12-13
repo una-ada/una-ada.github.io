@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>polychrome roadmap</title>
+  <link rel="stylesheet" href="/assets/log.css">
+  <style>
+    td {
+      height: 1em;
+      padding: 1px;
+      vertical-align: bottom;
+      width: 1em;
+    }
+    .emoji {
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="shortcut icon" type="image/png" href="/una-theme-icons/16px/etc/heart_kitty.png" />
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="chrome=1" />
+  <meta name="viewport" content="width=device-width" />
+  <script>
+    const
+      SUPERSCRIPT = n =>
+        String.fromCodePoint(
+          ...[...('' + n)].map(i =>
+            i > 0 && i < 4 ? [185, 178, 179][+i - 1] : +i + 8304
+          )
+      ),
+      TABLE = {
+        GENERIC: {
+          column: {
+            progress: "OOOO-",
+            references: [],
+          },
+          column_fluted:{
+            progress: "OOOO-",
+            references: [],
+          },
+          pilaster: {
+            progress: "OOOO-",
+            references: [],
+          },
+          pilaster_fluted: {
+            progress: "OOOO-",
+            references: [],
+          },
+        },
+        PERSIAN: {
+          persian_merlon: {
+            progress: "XXXXX",
+            references: [],
+          },
+          persian_merlon_stair: {
+            progress: "XXXXX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Part_of_the_monumental_double_staircase_leading_up_to_the_terrace,_Persepolis,_Iran_(47779523221).jpg",
+              "https://commons.wikimedia.org/wiki/File:PersepolisNegareh.jpg",
+              "https://commons.wikimedia.org/wiki/File:%D9%BE%D9%84%DA%A9%D8%A7%D9%86%DB%8C_%D8%AF%D8%B1_%DA%A9%D8%A7%D8%AE_%D8%AA%DA%86%D8%B1.jpg"
+            ],
+          },
+          persian_merlon_decorative: {
+            progress: "OOOOX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Persepolis_Reconstruction_Apadana_Toit_Chipiez.JPEG",
+              "https://commons.wikimedia.org/wiki/File:Persepolis_Rec_Iso_Toit_Tach_Chipiez.jpg"
+            ],
+          },
+          persian_architrave: {
+            progress: "XXXXX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Bull_capital_Apadana_(6).jpg"
+            ],
+          },
+          persian_bracket_abstract: {
+            progress: "XXXX-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Entrance_Museum_of_Persepolis.jpg"
+            ],
+          },
+          persian_bracket_bull: {
+            progress: "OOOOX",
+            references: [
+              "https://en.wikipedia.org/wiki/File:Perspolis.jpg",
+              "https://commons.wikimedia.org/wiki/File:Bull_capital_Apadana_(6).jpg",
+              "https://commons.wikimedia.org/wiki/File:Persepolis_Colonne_flandin.jpg",
+              "https://commons.wikimedia.org/wiki/File:%D8%AA%D8%AE%D8%AA_%D8%AC%D9%85%D8%B4%DB%8C%D8%AF_7.JPG"
+            ],
+          },
+          persian_bracket_bull_pilaster: {
+            progress: "OOXOX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Necropol.jpg"
+            ],
+          },
+          persian_bracket_bull_compact: {
+            progress: "XXXX-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Ferdowsi%27s_self-narration_at_the_end_of_his_life.jpg",
+              "https://commons.wikimedia.org/wiki/File:(Shah_-_Emam)_Reza_1.jpg"
+            ],
+          },
+          persian_bracket_griffin: {
+            progress: "XXXXX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Homa_Persepolis_Iran.JPG"
+            ],
+          },
+          persian_bracket_lion: {
+            progress: "XXXXX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Statue1_in_Persepolis.jpg"
+            ],
+          },
+          persian_bracket_lamassu: {
+            progress: "XXXXX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:National_Meusem_Darafsh_6_(50).JPG"
+            ],
+          },
+          persian_column_volute: {
+            progress: "OOOOX",
+            references: [
+              "https://en.wikipedia.org/wiki/File:Perspolis.jpg",
+              "https://commons.wikimedia.org/wiki/File:Persepolis_Colonne_flandin.jpg"
+            ],
+          },
+          persian_pilaster_volute: {
+            progress: "OOOO-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Kakh_Shahrbani_Achaemenid_architecture.jpg"
+            ],
+          },
+          persian_column_capital: {
+            progress: "OOOOX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Persepolis_Colonne_flandin.jpg"
+            ],
+          },
+          persian_pilaster_capital: {
+            progress: "OOOO-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Kakh_Shahrbani_Achaemenid_architecture.jpg"
+            ],
+          },
+          persian_column_base: {
+            progress: "XXXXX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Persepolis_Colonne_flandin.jpg",
+              "https://commons.wikimedia.org/wiki/File:Lion-persepolis.JPG",
+              "https://commons.wikimedia.org/wiki/File:Campaniforma_column_base_Apadana_Louvre.jpg"
+            ],
+          },
+          persian_pilaster_base: {
+            progress: "XXXX-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Kakh_Shahrbani_Achaemenid_architecture.jpg"
+            ],
+          },
+          persian_door_cornice: {
+            progress: "XXXX-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Parse7.jpg",
+              "https://commons.wikimedia.org/wiki/File:Tachar-Persepolis-Iran.tif?page=1"
+            ],
+          },
+          persian_doorway: {
+            progress: "XXXX-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Parse7.jpg",
+              "https://commons.wikimedia.org/wiki/File:Tachar-Persepolis-Iran.tif?page=1",
+              "https://commons.wikimedia.org/wiki/File:Necropol.jpg"
+            ],
+          },
+          persian_lamassu: {
+            progress: "XXXXX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Maneckji_Seth_Agiary,_Mumbai.jpg",
+              "https://commons.wikimedia.org/wiki/File:Gate_of_nations.JPG",
+              "https://commons.wikimedia.org/wiki/File:A_pair_of_lamassus_from_the_Throne_Room,_Room_B,_of_the_North-West_Palace_at_Nimrud,_Iraq,_9th_century_BC._The_British_Museum.jpg",
+              "https://commons.wikimedia.org/wiki/File:Winged_Human-headed_Bulls.JPG",
+              "https://commons.wikimedia.org/wiki/File:Louvre_room_229-Khorsabad-19676_AO0004.002.jpg"
+            ],
+          },
+          persian_dentals: {
+            progress: "XXXXX",
+            references: [],
+          },
+          persian_relief_lions: {
+            progress: "OOOO-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Necropol.jpg",
+              "https://commons.wikimedia.org/wiki/File:Personecropol_(3).jpg"
+            ],
+          },
+          persian_relief_rectangles: {
+            progress: "XXXX-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Tour_nagsh-e-rostam_iran.jpg",
+              "https://commons.wikimedia.org/wiki/File:Old_Achaemenian_temple_at_Pasargades.jpg"
+            ],
+          },
+          persian_relief_lotus: {
+            progress: "XXXX-",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Lotus_Achaemenid_architecture.JPG"
+            ],
+          },
+          persian_relief_faravahar: {
+            progress: "XXXXX",
+            references: [
+              "https://en.wikipedia.org/wiki/File:Faravahar_on_Fire_Temple,_Yazd.jpg",
+              "https://commons.wikimedia.org/wiki/File:Froohar.jpg",
+              "https://commons.wikimedia.org/wiki/File:Archer_King,_Fire_and_Foroohar.jpg"
+            ],
+          },
+          persian_relief_soldier: {
+            progress: "XXXXX",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Lancer_Darius_palace_Louvre_Sb3320.jpg",
+              "https://commons.wikimedia.org/wiki/File:Persepolis_T_Chipiez.jpg",
+              "https://commons.wikimedia.org/wiki/File:Immortels_-_dynamosquito.jpg",
+              "https://commons.wikimedia.org/wiki/File:2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg"
+            ],
+          },
+          persian_frieze_palm: {
+            progress: "XXX-X",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Decorative_motives_griffins_frieze_Louvre_Sb3322.jpg"
+            ],
+          },
+          persian_frieze_spirals: {
+            progress: "XXX-X",
+            references: [
+              "https://commons.wikimedia.org/wiki/File:Decorative_motives2_griffins_frieze_Louvre_Sb3323.jpg"
+            ],
+          },
+        }
+      }
+      newElement = (tag, contents = '', attributes = {}, children = []) => {
+        let el = document.createElement(tag);
+        el.innerHTML = contents;
+        Object.keys(attributes).forEach(v => el.setAttribute(v, attributes[v]));
+        children.forEach(child => el.appendChild(child));
+        return el;
+      };
+  </script>
+</head>
+
+<body>
+  <div class="article">
+    <table>
+      <thead class="key">
+        <tr class="key">
+          <td style="width:184px;">Block</td>
+          <td><abbr title="Model">Mo</abbr></td>
+          <td><abbr title="UV Map">UV</abbr></td>
+          <td><abbr title="VoxelShape (Hitbox)">Vx</abbr></td>
+          <td><abbr title="Template Texture">Tx</abbr></td>
+          <td><abbr title="Polychrome">Pc</abbr></td>
+          <td style="width:222px;">&nbsp;References</td>
+        </tr>
+      </thead>
+      <tbody class="progress-chart">
+      </tbody>
+    </table>
+  </div>
+  <script>
+    let output = document.querySelector('.progress-chart'),
+      key = document.querySelector('thead.key').children[0];
+    Object.keys(TABLE).forEach(i => {
+      key.children[0].innerHTML = i;
+      output.appendChild(key.cloneNode(1));
+      Object.keys(TABLE[i]).forEach(j => {
+        output.appendChild(newElement('tr', '', {},
+          [...TABLE[i][j].progress.split('').reduce(
+            (a, k) => a.push(newElement('td',
+              `<img src="/una-theme-icons/12px/emoji/${
+                k == 'O' ? '1f7e9' : k == 'X' ? '1f7e5' : '2b1b'
+              }.png" class="emoji" />`
+            )) && a,
+            [newElement('td', j)]),
+            newElement('td', '&nbsp;' + TABLE[i][j].references.map((url, i) => 
+              `<a href="${url}" target="_blank"><img  class="emoji"
+                src="/una-theme-icons/12px/type/image.png"/></a>`).join(" "))
+          ]
+        ))
+      })
+    });
+    document.querySelector('thead.key').remove();
+  </script>
+</body>
