@@ -58,7 +58,7 @@
         "Kannada (proportional)": [0x0C80, 0x0CFF],
         "Malayalam": [0x0D00, 0x0D7F],
         "Sinhala": [0x0D80, 0x0DFF],
-        "Thai": [0x0E00, 0x0E7F],
+        "Thai (proportional)": [0x0E00, 0x0E7F],
         "Lao": [0x0E80, 0x0EFF],
         "Tibetan": [0x0F00, 0x0FFF],
         "Myanmar": [0x1000, 0x109F],
@@ -420,7 +420,7 @@
     <p>
       this page uses <a href="https://github.com/opentypejs/opentype.js" target="_blank">opentype.js</a> to scan 猫.dev's
       version of
-      <a href="/theme/dist/cozette-ucsur-vector-1.1.0.woff" target="_blank">cozette-ucsur-vector-x.woff</a> (<a target="_blank"
+      <a href="/theme/dist/cozette-ucsur-vector-1.2.0.woff" target="_blank">cozette-ucsur-vector-x.woff</a> (<a target="_blank"
         href="https://github.com/una-ada/cozette-ucsur">cozette-(u)csur</a>) and
       generates a table of all available glyphs.
     </p>
@@ -428,7 +428,7 @@
   </div>
   <script>
     let output = document.querySelector('.char-chart');
-    fetch('/theme/dist/cozette-ucsur-vector-1.1.0.woff')
+    fetch('/theme/dist/cozette-ucsur-vector-1.2.0.woff')
       .then(r => r.arrayBuffer())
       .then(d =>
         (g =>
